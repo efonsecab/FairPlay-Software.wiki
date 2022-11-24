@@ -12,7 +12,7 @@ https://www.linkedin.com/feed/update/urn:li:ugcPost:6995115420550635520?updateEn
 * **FairPlayCondos**: A condominiums management platform, allowing administrators to manage multiple condominiums and users to reserve amenities. It also has a Per-Condominium Chat using SignalR. Currently in Development.
 * **FairPlayBlogs**: A blogging platform, allowing any user to create its own blog. Currently in Development.
 * **FairPlayDating**: A dating platform based on systems like Tinder or Bumble, however, focused on users success, and security with things like invite-only, user vouching, Content Moderation, and user verification. V0 is currently being converted to V1 in order to fit into the "FairPlay" category and architecture.
-* **FairPlaySocial**: A twitter competitor platform. Currently in the design phase.
+* **[FairPlaySocial](https://github.com/pticostaricags/FairPlaySocial)**: A twitter competitor platform. Currently in Development.
 * **FairPlayRides**: A platform to track your biking rides, similar to Strava. The initial POC is currently being converted in order to fit the "FairPlay" architecture.
 * **FairPlaySurveys**: A SurveyMonkey competitor platform. Currently in development of the initial POC.
 * **FairPlayFreelancer**: An Upwork competitor. Currently in the design phase.
