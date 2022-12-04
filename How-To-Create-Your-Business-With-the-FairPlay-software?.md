@@ -14,3 +14,10 @@ When your ideas match your passion, that will be a very good sign of a business 
 
 ### Validate your idea
 Usually, the problems you have identified are in a hypothesis stage, meaning, at this point, you don't know if the problem is really a problem or a need for a sufficient number of persons who could become potential customers and make your business idea a profitable success.
+
+There are many ways to validate your idea, here are some links with information on strategies to validate your business idea
+
+* https://www.ownr.co/blog/how-to-validate-a-business-idea/
+* https://www.failory.com/blog/how-to-validate-startup-ideas
+* https://microconf.com/latest/how-to-validate-your-startup-idea
+* https://www.entrepreneur.com/starting-a-business/validating-your-business-idea-with-pat-flynn/433451
