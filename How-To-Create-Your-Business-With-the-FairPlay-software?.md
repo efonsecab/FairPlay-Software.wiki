@@ -36,3 +36,11 @@ As mentioned before, developing software can be expensive, and there are two com
 * Professionally developed software tend to be expensive, especially if it is Custom Development.
 
 That's where the systems in the "FairPlay" category come to the rescue, they are Open-Source software solutions specifically designed to be low-cost, extensible and of high-quality. 
+
+### Where to Learn How To Create A Business?
+While it is feasible to learn on your own, it is more efficient to learn from programs specifically designed to help you in this path, here are some places where you can learn ho to create a business, grow your entrepreneurship network, and in some cases even get access to funding.
+* https://www.failory.com/blog/startup-accelerators
+
+I can personally recommend
+* Founder Institute: has a great program, especially designed to help you validate or discard your idea and strategy. Intensive work, and people get "eliminated" from the active semester when they don't meet deadlines, however, they are re-invited to join for the next semesters, meaning the entrepreneurs can work polish their ideas with the lessons learned and join with the polished idea or a new one.
+* CoFoundersLab: Have frequent meetings and pitch opportunities, where you can pitch your idea to lots of people with experience and get a lot of feedback on your idea., these pitches help you grow your network and in many cases, even find Co-Founders with similar value and interests, sometimes, even funding opportunities from investor arise from the pitches in these meetings.
