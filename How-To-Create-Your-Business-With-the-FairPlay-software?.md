@@ -21,3 +21,11 @@ There are many ways to validate your idea, here are some links with information 
 * https://www.failory.com/blog/how-to-validate-startup-ideas
 * https://microconf.com/latest/how-to-validate-your-startup-idea
 * https://www.entrepreneur.com/starting-a-business/validating-your-business-idea-with-pat-flynn/433451
+
+### The Business Plan
+When creating a business, your need to have a clearly defined goa, a clearly defined strategy, and ways to eliminate or at least mitigate potential risk you may find on the way, your business plan is one of the best tools which will help you with all of it.
+There are multiple types of business plans, and the best one will depend on a lot of factors, however, a common recommendation, especially for those with no previous experience in the entrepreneurship field, is to "fail fast", the reasons being that a lot of business ideas will fail and will have to  be either discarded or modified, for example, some of the most-well known videogames were not an immediate success nor the first game produced by the developer, in fact, there is a pattern that the developer usually created around 20-30 videogames attempts before one becomes a big hit, videogames are a type of software, and developing software can be expensive, especially if you need high quality products and professionals who know what they are doing, that is one of the reasons why you need to 
+* Understand your initial idea might not work and may need to be transformed or totally discarded
+* Validate your ide, without spending valuable resources
+* Create free/low-cost prototypes and MVPs
+
