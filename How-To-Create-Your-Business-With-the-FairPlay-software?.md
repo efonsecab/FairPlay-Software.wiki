@@ -10,4 +10,7 @@ A problem can be something like
 
 ### Have an idea
 Humans tend to have a lot of incredible ideas, it is recommended to take notes on them, as soon as you get an idea, or even an interesting thought, write it in a note and save it in an easy-accessible and organized location, e.g.: Your phone notes or voice recording as soon as you get the idea or the thought, then, write it in a Word File in Office 365, Google Cloud, Github Wiki, or any other of your preference.
-When your ideas match your passion, that will be a very good sign of a business you may want to start
+When your ideas match your passion, that will be a very good sign of a business you may want to start.
+
+### Validate your idea
+Usually, the problems you have identified are in a hypothesis stage, meaning, at this point, you don't know if the problem is really a problem or a need for a sufficient number of persons who could become potential customers and make your business idea a profitable success.
