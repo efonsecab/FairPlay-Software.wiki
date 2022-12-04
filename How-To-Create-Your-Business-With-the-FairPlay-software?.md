@@ -30,3 +30,9 @@ There are multiple types of business plans, and the best one will depend on a lo
 * Create free/low-cost prototypes and MVPs (Minimum Viable Products)
 
 ### Creating your MVPs
+Depending on your business idea and what you want to achieve, you might be able to validate your idea with something as simple as an Excel spreadsheet, however, the further your see your idea becoming something viable, the more complex your solution becomes, lots of business ideas need to be solved with Custom Developed Software.
+As mentioned before, developing software can be expensive, and there are two common problems
+* Low-cost software tend to be very bad, and usually needs to be totally replaced, sometimes in less than a year.
+* Professionally developed software tend to be expensive, especially if it is Custom Development.
+
+That's where the systems in the "FairPlay" category come to the rescue, they are Open-Source software solutions specifically designed to be low-cost, extensible and of high-quality. 
