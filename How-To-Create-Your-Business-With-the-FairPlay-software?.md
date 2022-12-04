@@ -9,4 +9,4 @@ A problem can be something like
 * Make it easier for new entrepreneurs to acquire low-cost high-quality software to run their business.
 
 ### Have an idea
-Humans tend to have a lot of incredible ideas
+Humans tend to have a lot of incredible ideas, it is recommended to take notes on them, as soon as you get an idea, or even an interesting thought, write it in a note and save it in an easy-accessible and organized location, e.g.: Your phone notes or voice recording as soon as you get the idea or the thought, then, write it in a Word File in Office 365, Google Cloud, Github Wiki, or any other of your preference.
