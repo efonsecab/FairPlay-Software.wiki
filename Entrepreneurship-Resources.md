@@ -1,3 +1,13 @@
+## Customer Discovery
+* https://youtu.be/0qMtqqjZRkA
+* https://youtu.be/Omg02b-Z4h0
+* https://youtu.be/dvzOegvDahA
+* https://youtu.be/PTAGwfWpbjg
+* https://youtu.be/C3di5YcJm6s
+* https://youtu.be/jYtv1qemcgk
+* https://youtu.be/V3syNbgSkwE
+* https://youtu.be/UkiHbRmKR4o
+
 ## Customer Development
 * http://www.startuplessonslearned.com/2008/11/what-is-customer-development.html
 * https://youtu.be/GVXYAwXHpvg
