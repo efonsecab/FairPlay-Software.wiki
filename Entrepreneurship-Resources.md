@@ -2,9 +2,9 @@
 * [Bob Dorf - 7 - Customer Discovery rules](https://youtu.be/0qMtqqjZRkA)
 * [The Steps of Customer Discovery](https://youtu.be/Omg02b-Z4h0)
 * [Expanding Customer Discovery](https://youtu.be/dvzOegvDahA)
-* https://youtu.be/PTAGwfWpbjg
-* https://youtu.be/C3di5YcJm6s
-* https://youtu.be/jYtv1qemcgk
+* [Steve Blank: Acting on Customer Discovery](https://youtu.be/PTAGwfWpbjg)
+* [VNIT Entrepreneurship - Customer Discovery](https://youtu.be/C3di5YcJm6s)
+* [VNIT Entrepreneurship - Customer Discovery Part II](https://youtu.be/jYtv1qemcgk)
 * https://youtu.be/V3syNbgSkwE
 * https://youtu.be/UkiHbRmKR4o
 
